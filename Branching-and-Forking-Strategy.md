@@ -1,0 +1,1 @@
+See https://github.com/01org/dleyna-core/wiki/Branching-and-Forking-Strategy
